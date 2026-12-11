@@ -1,17 +1,26 @@
-# xenhub
+# XENHUB
 
-A new Flutter project.
+A Flutter application targeting Android, Windows, and other Flutter-supported platforms.
 
-## Getting Started
+## Run locally
 
-This project is a starting point for a Flutter application.
+Install the [Flutter SDK](https://docs.flutter.dev/get-started/install), then run:
 
-A few resources to get you started if this is your first Flutter project:
+```bash
+flutter pub get
+flutter run
+```
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Run the project checks with:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter test
+```
+
+## Project layout
+
+- `lib/` — application source
+- `test/` — Flutter tests
+- `android/`, `windows/` — platform-specific files
+
+The app uses Dart SDK `^3.11.0`.
